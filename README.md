@@ -1,0 +1,2 @@
+# kanzii
+tugas array
